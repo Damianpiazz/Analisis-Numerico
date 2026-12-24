@@ -1,0 +1,17 @@
+# Entornos virtuales de Python
+venv/
+.venv/
+
+# Cache y compilados de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Puntos de control de Jupyter
+.ipynb_checkpoints/
+
+# Estado local generado por herramientas (.atl/skill-registry)
+.atl/
+
+# Variables de entorno
+.env
